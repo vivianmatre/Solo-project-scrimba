@@ -36,7 +36,7 @@ img {
     padding: 20px 20px 20px 20px;
     display: flex;
     justify-content: space-around;
-    text-align: center;
+    text-align: center; 
     background: #faedcd;
     color: #450920;
     border-bottom: 5px solid #d4a373;
@@ -44,6 +44,7 @@ img {
     .guidetext1 {
         weight: 700;
         size: 24px;
+        padding: 50px 0px 50px 0px;
         line height: 100%;
         Letter spacing: 0%
         Horizontal alignment: center
