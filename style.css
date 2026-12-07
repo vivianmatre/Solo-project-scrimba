@@ -44,7 +44,27 @@ img {
     color: #450920;
     border-bottom: 5px solid #d4a373;
    } 
-
+    .guidetext1 {
+        weight: 700;
+        size: 24px;
+        line height: 100%;
+        Letter spacing: 0%
+        Horizontal alignment: center
+ }
+     .guidetext2 {
+        weight: 400;
+        size: 16px;
+        line height: 100%;
+        Letter spacing: 0%
+        Horizontal alignment: center
+ }
+    .guidetext3 {
+        weight: 700;
+        size: 16px;
+        line height: 100%;
+        Letter spacing: 0%
+        Horizontal alignment: center
+    }
    .italic {
     font-style: italic;
    }
