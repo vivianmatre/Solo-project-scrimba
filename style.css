@@ -21,26 +21,29 @@ img {
     width: 720px;
     height: 343px;
 }
-
+  .guide.image {
+    width: 180px;
+    height: 248px;
+    top: 73px;
+    left: 173px;
+    radius: 10px;
+}
 .guide {
-    width: 720px;
-    height: 394px;
-    top: 721px;
+    width: 400px;
+    height: 294px;
+    top: 50px;
+    left: 160px;
+    radius: 10px;
     margin: auto;
-    border: 1px solid #d4a373;
-    padding: 20px;
+    border: 15px solid #d4a373;
+    padding: 20px 50px 20px 50px;
     display: flex;
     justify-content: space-around;
     text-align: center;
     background: #faedcd;
-    color: #ccd5ae;
+    color: #450920;
     border-bottom: 5px solid #d4a373;
    } 
-
-   .guide.image {
-    width: 300px;
-    height: auto;
-}
 
    .italic {
     font-style: italic;
