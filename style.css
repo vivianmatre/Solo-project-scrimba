@@ -18,19 +18,15 @@ img {
 }
 
 .hero.image {
-    width: 100%;
-    height: auto;
-}
-
-.guide.image {
-    width: 100px;
-    height: auto;
+    width: 720px;
+    height: 343px;
 }
 
 .guide {
-    width: 400px;
-    margin-left: auto;
-    margin-right: auto;
+    width: 720px;
+    height: 394px;
+    top: 721px;
+    margin: auto;
     border: 1px solid #d4a373;
     padding: 20px;
     display: flex;
@@ -40,6 +36,11 @@ img {
     color: #ccd5ae;
     border-bottom: 5px solid #d4a373;
    } 
+
+   .guide.image {
+    width: 300px;
+    height: auto;
+}
 
    .italic {
     font-style: italic;
