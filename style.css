@@ -19,11 +19,10 @@ img {
 
 .hero.image {
     width: 720px;
-    height: 343px;
+    height: 343;
 }
   .guide.image {
-    width: 200px;
-    height: 248px;
+    width: 150px;
 }
 .guide {
     width: 400px;
