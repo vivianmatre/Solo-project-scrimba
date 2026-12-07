@@ -11,6 +11,9 @@ DARK BLUE: #1D3557
 body {
     margin: 0;
     text-align: center;
+    Color: #white;
+    background-image: url("image/os2.jpeg");
+    background-size: cover;
 }
 
 img {
