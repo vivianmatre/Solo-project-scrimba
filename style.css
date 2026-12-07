@@ -22,11 +22,12 @@ img {
     height: 343px;
 }
   .guide.image {
-    width: 180px;
+    width: 200px;
     height: 248px;
     top: 73px;
     left: 173px;
     radius: 10px;
+    border: 2px solid #d4a373;
 }
 .guide {
     width: 400px;
