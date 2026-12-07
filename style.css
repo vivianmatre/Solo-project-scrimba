@@ -24,10 +24,6 @@ img {
   .guide.image {
     width: 200px;
     height: 248px;
-    top: 73px;
-    left: 173px;
-    radius: 10px;
-    border: 2px solid #d4a373;
 }
 .guide {
     width: 400px;
@@ -36,8 +32,8 @@ img {
     left: 160px;
     radius: 10px;
     margin: auto;
-    border: 15px solid #d4a373;
-    padding: 20px 50px 20px 50px;
+    border: 100px solid #ffffff;
+    padding: 20px 20px 20px 20px;
     display: flex;
     justify-content: space-around;
     text-align: center;
