@@ -42,24 +42,3 @@ img {
     color: #450920;
     border-bottom: 10px solid #d4a373;
 } 
-    .guidetext1 {
-        font-weight: 700;
-        font-size: 24px;
-        padding: 50px 0px 50px 0px;
-        text-align: center;
-}
-     .guidetext2 {
-        font-weight: 400;
-        font-size: 16px;
-        padding: 10px 0px 20px 0px;
-        text-align: center;
-}
-    .guidetext3 {
-        font-weight: 700;
-        font-size: 16px;
-        padding: 10px 0px 20px 0px;
-        text-align: center;
-}
-   .italic {
-    font-style: italic;
-}
