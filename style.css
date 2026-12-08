@@ -21,11 +21,12 @@ img {
     width: 800px;
     height: 343;
 }
+
   .guide.image {
     width: 400px;
     height: 294px;
-
 }
+
 .guide {
     width: 400px;
     height: 294px;
@@ -40,7 +41,7 @@ img {
     text-align: center; 
     background: #faedcd;
     color: #450920;
-    border-bottom: 5px solid #d4a373;
+    border-bottom: 30px dotted #d4a373;
    } 
     .guidetext1 {
         font-weight: 700;
