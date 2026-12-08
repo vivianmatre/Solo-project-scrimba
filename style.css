@@ -33,12 +33,11 @@ img {
     left: 160px;
     border-radius: 30px;
     margin: auto;
-    border: 100px solid #ffffff;
-    padding: 100px 200px 20px 30px;
+    padding: 100px 100px 100px 100px;
     display: flex;
     justify-content: space-around;
     text-align: center; 
     background: #faedcd;
     color: #450920;
-    border-bottom: 10px solid #d4a373;
+    border-bottom: 60px solid #d4a373;
 } 
