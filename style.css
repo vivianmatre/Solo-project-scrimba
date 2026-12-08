@@ -46,22 +46,18 @@ img {
         font-weight: 700;
         font-size: 24px;
         padding: 50px 0px 50px 0px;
-        line-height: 100%;
-        letter-spacing: 0%;
         initial-letter-align: center
  }
      .guidetext2 {
         font-weight: 400;
         font-size: 16px;
-        line-height: 100%;
-        letter-spacing: 0%;
+        padding: 50px 0px 50px 0px;
         initial-letter-align: center
  }
     .guidetext3 {
         font-weight: 700;
         font-size: 16px;
-        line-height: 100%;
-        letter-spacing: 0%;
+        padding: 10px 0px 20px 0px;
         initial-letter-align: center
     }
    .italic {
