@@ -24,6 +24,7 @@ img {
 #guide.image {
   width: 300px;
   height: 300px;
+  padding: 10px 100px 10px 20px;
 }
 .guide {
     width: 300px;
@@ -39,20 +40,20 @@ img {
     border-bottom: 10px solid #d7af88;
 } 
 .guide-title {
-    font-size: 20px;
+    font-size: 10px;
     font-weight: bold;
     margin: auto;  
     text-align: center; 
 }
 .guide-title2 {
-    font-size: 20px;
+    font-size: 10px;
     font-weight: italic;
-    margin: auto;
+    margin: 0;
     text-align: center;
 }
 .guide-name {
-    font-size: 20px;
+    font-size: 10px;
     font-weight: bold;
-    margin: auto;
+    margin: 0;
     text-align: center;
 }
