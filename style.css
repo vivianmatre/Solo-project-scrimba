@@ -43,17 +43,20 @@ img {
     font-size: 15px;
     font-weight: bold;
     margin: auto;  
+    justify-content: space-around;
     text-align: center; 
 }
 .guide-title2 {
     font-size: 15px;
     font-weight: italic;
     margin: 0;
+    justify-content: center;
     text-align: center;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
     margin: 0;
+    justify-content: space-around;
     text-align: center;
 }
