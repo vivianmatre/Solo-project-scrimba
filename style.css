@@ -18,18 +18,18 @@ img {
 }
 
 .hero.image {
-    width: 720px;
+    width: 800px;
     height: 343;
 }
   .guide.image {
-    width: 150px;
+    width: 400px;
 }
 .guide {
     width: 400px;
     height: 294px;
     top: 50px;
     left: 160px;
-    radius: 10px;
+    border-radius: 10px;
     margin: auto;
     border: 100px solid #ffffff;
     padding: 20px 20px 20px 20px;
@@ -41,26 +41,26 @@ img {
     border-bottom: 5px solid #d4a373;
    } 
     .guidetext1 {
-        weight: 700;
-        size: 24px;
+        font-weight: 700;
+        font-size: 24px;
         padding: 50px 0px 50px 0px;
-        line height: 100%;
-        Letter spacing: 0%
-        Horizontal alignment: center
+        line-height: 100%;
+        letter-spacing: 0%;
+        initial-letter-align: center
  }
      .guidetext2 {
-        weight: 400;
-        size: 16px;
-        line height: 100%;
-        Letter spacing: 0%
-        Horizontal alignment: center
+        font-weight: 400;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        initial-letter-align: center
  }
     .guidetext3 {
-        weight: 700;
-        size: 16px;
-        line height: 100%;
-        Letter spacing: 0%
-        Horizontal alignment: center
+        font-weight: 700;
+        font-size: 16px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        initial-letter-align: center
     }
    .italic {
     font-style: italic;
