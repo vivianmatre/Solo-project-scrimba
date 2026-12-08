@@ -14,7 +14,7 @@ body {
 }
 
 img {
-    width: 300px;
+    width: 200px;
 }
 
 .hero.image {
@@ -28,13 +28,13 @@ img {
   height: 300px;
 }
 .guide {
-    width: 400px;
-    height: 294px;
-    border-radius: 25px;
-    margin: auto;
+    width: 300px;
+    height: 200px;
+    border-radius: 15px;
+    margin: 50px 100px 50px 100px;
     padding: 50px 100px 50px 100px;
     display: flex;
-    justify-content: space-around;
+    justify-content: center;
     text-align: center; 
     background: #faedcd;
     color: #450920;
