@@ -21,7 +21,12 @@ img {
     width: 800px;
     height: 343;
 }
-
+.guide.image {
+  border-radius: 10px;
+  padding: 20px;
+  width: 300px;
+  height: 300px;
+}
 .guide {
     width: 400px;
     height: 294px;
@@ -35,9 +40,3 @@ img {
     color: #450920;
     border-bottom: 15px solid #d4a373;
 } 
-.guide.image {
-  border-radius: 10px;
-  padding: 20px;
-  width: 300px;
-  height: 300px;
-}
