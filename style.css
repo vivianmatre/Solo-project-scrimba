@@ -23,17 +23,17 @@ img {
 }
   .guide.image {
     width: 400px;
-    
+
 }
 .guide {
     width: 400px;
     height: 294px;
     top: 50px;
     left: 160px;
-    border-radius: 10px;
+    border-radius: 30px;
     margin: auto;
     border: 100px solid #ffffff;
-    padding: 20px 20px 20px 20px;
+    padding: 20px 30px 20px 30px;
     display: flex;
     justify-content: space-around;
     text-align: center; 
