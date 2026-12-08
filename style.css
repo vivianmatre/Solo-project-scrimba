@@ -23,7 +23,8 @@ img {
 }
 
 .guide.image {
-    width: 400px;
+    width: 50px;
+    height: 100px;
 }
 
 .guide {
@@ -38,4 +39,5 @@ img {
     background: #faedcd;
     color: #450920;
     border-bottom: 15px solid #d4a373;
+    
 } 
