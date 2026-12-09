@@ -56,5 +56,6 @@ img {
 .guide.image {
    width: 300px;
    border-radius: 15px;
+   display: flex;
    margin-right: auto;
 }
