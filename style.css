@@ -25,7 +25,7 @@ img {
     width: 300px;
     height: 200px;
     border-radius: 15px;
-    display: flex;;
+    display: flex;
     justify-content: left;
     padding: 50px 100px 50px 100px;
     margin-left: auto;
@@ -38,8 +38,7 @@ img {
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    display: flex;
-    justify-content: right;
+    margin-left: auto;
 }
 .guide-title2 {
     font-size: 15px;
