@@ -38,23 +38,23 @@ img {
     font-size: 15px;
     font-weight: bold;
     display: flex;
-    margin-left; auto;
+    margin-right; auto;
 }
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
     display: flex;
-    margin-left: auto;
+    margin-right: auto;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
     display: flex;
-    margin-left: auto;
+    margin-right: auto;
 }
 .guide.image {
    width: 300px;
    border-radius: 15px;
    display: flex;
-   margin-right: auto;
+   margin-left: auto;
 }
