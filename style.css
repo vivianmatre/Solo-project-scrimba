@@ -33,7 +33,7 @@ img {
     margin: auto;
     padding: 50px 100px 50px 100px;
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     text-align: center;
     background: #faedcd;
     color: #450920;
