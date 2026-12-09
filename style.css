@@ -27,7 +27,7 @@ img {
     border-radius: 15px;
     display: flex;
     padding: 50px 100px 50px 100px;
-    margin: 100px 50px 100px 50px;
+    margin: auto;
     text-align: center;
     background: #faedcd;
     color: #450920;
