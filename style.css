@@ -38,6 +38,7 @@ img {
   width: 300px;
   display: block;
   margin-right: auto;
+  border-radius: 15px;
 }
 .guide-title {
     font-size: 15px;
