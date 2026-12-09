@@ -38,6 +38,7 @@ img {
 .guide-title {
     font-size: 15px;
     font-weight: bold;
+    justify-content: right;
 }
 .guide-title2 {
     font-size: 15px;
