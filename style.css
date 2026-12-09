@@ -24,7 +24,7 @@ img {
 .guide.image {
   width: 300px;
   height: 300px;
-  margin: 5px 10px 5px 10px;
+  margin: 5px 100px 5px 5px;
 }
 .guide {
     width: 300px;
@@ -46,7 +46,7 @@ img {
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
-    margin: 5px 0px 5px 100px;
+    margin: 5px 0px 5px 70px;
 }
 .guide-name {
     font-size: 15px;
