@@ -42,17 +42,15 @@ img {
     font-size: 15px;
     font-weight: bold;
     margin: 5px 0px 5px 0px;
-    text-align: right;
 }
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
     margin: 5px 0px 5px 0px;
-    text-align: justify;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
     margin: 5px 0px 5px 0px;
-    text-align: justify;
+    padding: 10px 10px 10px 10px;
 }
