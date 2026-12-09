@@ -21,23 +21,23 @@ img {
     width: 800px;
     height: 343;
 }
-.guide.image {
-  width: 300px;
-  height: 300px;
-  margin: 5px 100px 5px 5px;  Ingen reaksjon ved enring her
-}
 .guide {
     width: 300px;
     height: 200px;
     border-radius: 15px;
     display: flex;
-    padding: 50px 100px 50px 100px;
+    padding: 200px 100px 50px 100px;
     margin: auto;
     text-align: center;
     background: #faedcd;
     color: #450920;
     border-bottom: 10px solid #d7af88;
 } 
+.guide.image {
+  width: 300px;
+  height: 300px;
+  margin: 5px 100px 5px 5px;  
+}
 .guide-title {
     font-size: 15px;
     font-weight: bold;
