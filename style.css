@@ -34,14 +34,9 @@ img {
     color: #450920;
     border-bottom: 10px solid #d7af88;
 } 
-.guide.image {
-   width: 300px;
-   border-radius: 15px;
-}
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    justify-content: right;
 }
 .guide-title2 {
     font-size: 15px;
@@ -50,4 +45,8 @@ img {
 .guide-name {
     font-size: 15px;
     font-weight: bold;
+}
+.guide.image {
+   width: 300px;
+   border-radius: 15px;
 }
