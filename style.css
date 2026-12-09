@@ -17,10 +17,23 @@ img {
     width: 200px;
 }
 
-.hero.image {
-    width: 800px;
-    height: 343;
+.herosection {
+    background-image: url("images/os2.jpeg");
+    background-size: cover;
+    width: 1300px;
+    color: rgb(255, 255, 255);
+    text-align: center;
 }
+
+.h1 {
+
+}
+
+.h2 {
+    
+}
+
+
 .guide {
     display: flex;
     flex-direction: row;
@@ -28,7 +41,7 @@ img {
     justify-content: flex-start;
     gap: 30px;
 
-    width: 30%;
+    width: 40%;
     min-height: 250px;
     box-sizing: border-box;
     padding: 30px;
@@ -37,7 +50,7 @@ img {
     background: #faedcd;
     color: #450920;
     border-bottom: 10px solid #d7af88;
-    border-radius: 15px;
+    border-radius: 12px;
 } 
 .guide-text {
    display: flex;
@@ -48,22 +61,23 @@ img {
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    margin; 0 0 15px 0;
+    margin: 0 0 20px 0;
 }
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
-    margin: 0 0 15px 0;
+    margin: 0 0 20px 0;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
     margin: 0;
 }
-.guide.image {
+.guideimg {
    width: 200px;
    height: auto;
-   border-radius: 15px;
+   border-radius: 12px;
    margin: 0;
    flex-shrink: 0;
+   display: block;
 }
