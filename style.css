@@ -41,18 +41,18 @@ img {
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    margin: 20px 10px 20px 50px;
+    margin: 20px 10px 5px 50px;
     text-align: justify; 
 }
 .guide-title2 {
-    font-size: 15px;
+    font-size: 10px;
     font-style: italic;
-    margin: 20px 10px 20px 50px;
+    margin: 5px 10px 5px 50px;
     text-align: justify;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
-    margin: 20px 10px 20px 50px;
+    margin: 5px 10px 5px 50px;
     text-align: justify;
 }
