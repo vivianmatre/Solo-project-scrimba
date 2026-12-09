@@ -43,12 +43,15 @@ img {
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
+    margin-left: auto;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
+    margin-left: auto;
 }
 .guide.image {
    width: 300px;
    border-radius: 15px;
+   margin-right: auto;
 }
