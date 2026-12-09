@@ -22,39 +22,48 @@ img {
     height: 343;
 }
 .guide {
-    width: 300px;
-    height: 200px;
-    border-radius: 15px;
-    justify-content: left;
-    padding: 50px 100px 50px 100px;
-    margin-left: auto;
-    margin-right: auto;
-    margin-top: 40px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 30px;
+
+    width: 80%;
+    min-height: 200px;
+    box-sizing: border-box;
+    padding: 30px;
+
+    margin: 40px auto;
     background: #faedcd;
     color: #450920;
     border-bottom: 10px solid #d7af88;
+    border-radius: 15px;
 } 
+.guide-text {
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   flex: 1;
+}
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    display: flex;
-    margin-right; auto;
+    margin; 0 0 15px 0;
 }
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
-    display: flex;
-    margin-right: auto;
+    margin: 0 0 15px 0;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
-    display: flex;
-    margin-right: auto;
+    margin: 0;
 }
 .guide.image {
-   width: 300px;
+   width: 200px;
+   height: auto;
    border-radius: 15px;
-   display: flex;
-   margin-left: auto;
+   margin: 0;
+   flex-shrink: 0;
 }
