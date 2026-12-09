@@ -33,7 +33,7 @@ img {
     margin: auto;
     padding: 50px 100px 50px 100px;
     display: flex;
-    justify-content: space-between;
+    justify-content: space-around;
     text-align: center;
     background: #faedcd;
     color: #450920;
@@ -43,20 +43,17 @@ img {
     font-size: 15px;
     font-weight: bold;
     margin: auto;  
-    justify-content: space-around;
     text-align: center; 
 }
 .guide-title2 {
     font-size: 15px;
     font-weight: italic;
     margin: 0;
-    justify-content: center;
     text-align: center;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
     margin: 0;
-    justify-content: space-around;
     text-align: center;
 }
