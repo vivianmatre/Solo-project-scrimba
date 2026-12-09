@@ -32,6 +32,7 @@ img {
     border-radius: 15px;
     display: flex;
     padding: 50px 100px 50px 100px;
+    margin: auto;
     text-align: center;
     background: #faedcd;
     color: #450920;
@@ -45,7 +46,7 @@ img {
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
-    margin: 5px 0px 5px 0px;
+    margin: 5px 0px 5px 100px;
 }
 .guide-name {
     font-size: 15px;
