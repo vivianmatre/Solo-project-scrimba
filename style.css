@@ -47,12 +47,12 @@ img {
 .guide-title2 {
     font-size: 15px;
     font-style: italic;
-    margin: 0;
+    margin: auto;
     text-align: center;
 }
 .guide-name {
     font-size: 15px;
     font-weight: bold;
-    margin: 0;
+    margin: auto;
     text-align: center;
 }
