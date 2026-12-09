@@ -38,7 +38,7 @@ img {
 .guide-title {
     font-size: 15px;
     font-weight: bold;
-    display: block;
+    display: inline;
     margin-left: auto;
 }
 .guide-title2 {
