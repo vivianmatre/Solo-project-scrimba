@@ -133,13 +133,12 @@ img {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: flex-start;
     gap: 30px;
 
     width: 40%;
-    min-height: 350px;
+    min-height: 400px;
     box-sizing: border-box;
-    padding: 30px;
+    padding: 40px;
 
     margin: 80px auto;
     background: #c4c6c1;
@@ -152,16 +151,21 @@ img {
    flex-direction: column;
    justify-content: center;
    flex: 1;
+   min-width: 0;
 }
 .guide-title {
     font-size: 18px;
     font-weight: bold;
     margin: 0 0 20px 0;
+    flex: 1;
+    min-width: 0;
 }
 .guide-title2 {
     font-size: 18px;
     font-style: italic;
     margin: 0 0 20px 0;
+    flex: 1;
+    min-width: 0;
 }
 .guide-name {
     font-size: 18px;
@@ -169,10 +173,11 @@ img {
     margin: 0;
 }
 .guideimg {
-   width: 200px;
+   width: 45%;
    height: auto;
    border-radius: 12px;
    margin: 0;
    flex-shrink: 0;
    display: block;
+   object-fit: cover;
 }
